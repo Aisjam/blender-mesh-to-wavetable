@@ -96,4 +96,17 @@ This produces 524,288 samples in consecutive single-cycle frames. Import as a wa
 ### v1.0.0
 - Six-axis orthographic projection, four projection modes, waveform previews and WAV export.
 
-Created by [Aisjam](https://aisjam.com.au/).
+---
+
+## Support & Connect
+
+If you find this tool useful, consider giving the repository a ⭐ on GitHub. It helps others discover the project and supports the continued development of free creative tools.
+
+- [Website](https://aisjam.com.au/)
+- [GitHub](https://github.com/Aisjam)
+- [YouTube — Aisjam](https://www.youtube.com/@Aisjam)
+- [YouTube — Aisjam 3D](https://www.youtube.com/@aisjam3D)
+- [YouTube — Aisjam Immersive](https://www.youtube.com/@AisjamImmersive)
+- [Explore more Blender tools](https://github.com/Aisjam/Blender)
+
+Created by [Aisjam](https://aisjam.com.au/)
