@@ -4,6 +4,22 @@
 
 Instead of tracing vertex order, the add-on projects the mesh along one of six axes. Each scanline becomes a single-cycle waveform; successive scanlines form the wavetable.
 
+## Examples — Blender to Vital
+
+Mesh geometry in Blender alongside the resulting wavetable in Vital.
+
+### Sound Design — 3D typography
+
+![Sound Design text mesh and its wavetable in Vital](images/sound-design.webp)
+
+### Polyend Tracker — hardware-inspired mesh
+
+![Polyend Tracker mesh and its wavetable in Vital](images/polyend-tracker.webp)
+
+### Money — scattered coins
+
+![Coin pile mesh and its wavetable in Vital](images/money.webp)
+
 ## Installation
 
 1. Download [aisjam_bounds_to_wavetable.py](aisjam_bounds_to_wavetable.py) using GitHub's Raw or Download button.
